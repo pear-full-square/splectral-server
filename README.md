@@ -1,8 +1,8 @@
 # splectral-server
 
-Splectral's server on an mrepo: an install and its commands shown in a browser as they complete.
+SPLectral's server on an mrepo: an install and its commands shown in a browser as they complete.
 
-Splectral is an app platform: an mrepo of its own beside the host, its
+SPLectral is an app platform: an mrepo of its own beside the host, its
 components apps. Started, it runs a server, the data layer: it follows
 the root mrepo's outbox folder and shows the install as a tree and its
 commands; it serves the site, a tab each, and routes the browser to its
@@ -34,7 +34,7 @@ haicc splectral/help service/start
 
 ## The site
 
-A static page, its tabs Splectral's own page (`install`) then each
+A static page, its tabs SPLectral's own page (`install`) then each
 component, past five the rest in a drop-down. The URI is chopped: the
 site serves `/`, a component its first name and the rest:
 `/help/hdlc/validation` is the site, the tab `help` chosen, the help
@@ -66,14 +66,14 @@ free one. `GET` only.
 | `/record/<key>` | one record whole, as its folder holds it |
 | `/structure` | `{ root, nodes }`: the install's mrepos, a tree, each with its state |
 | `/stream` | each new line as it arrives, and the structure when it changed (Server-Sent Events) |
-| `/<position>/<path>` | a component's page: asked of it through its Splectral inbox (`internal/components`) |
+| `/<position>/<path>` | a component's page: asked of it through its SPLectral inbox (`internal/components`) |
 
 ## Rules
 
 - **The data layer**: it sends the commands its components ask for, as
   a terminal sends them, into the root mrepo's inbox; it writes its own
   state, `splectral.json` in its mrepo's folder, and the components'
-  Splectral inboxes. It interprets nothing of a component's.
+  SPLectral inboxes. It interprets nothing of a component's.
 - **One subscription**: a folder of completed records. What it follows
   is said in its status and on the page.
 - **Its own process**, ended by `stop`, and by itself when its mrepo's

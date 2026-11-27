@@ -1,6 +1,6 @@
 # page
 
-The one page Splectral serves: the install as a tree, and its commands, the newest first.
+The one page SPLectral serves: the install as a tree, and its commands, the newest first.
 
 ## Signature
 
