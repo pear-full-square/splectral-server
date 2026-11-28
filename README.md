@@ -45,7 +45,7 @@ tabs; a component opens its real estate within. The server's for now
 ## The page
 
 Its own page, `/install`. The install, as its commands made it: its mrepos a tree, each with its
-service state; a swarm's nodes under their swarm, a swarm node one node
+service state; a swarm's peers under their swarm, a swarm's peer one node
 with its container's state beside its own. It is folded from the
 records: nothing is asked of the mrepos.
 
